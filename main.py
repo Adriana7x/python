@@ -1,3 +1,21 @@
+print("-------------------------------------")
+estudiantes = []
+control = "s"
+
+while control == "s":
+    nombre = input("Ingrese Nombre: ")
+    nota = float(input("Ingrese Nota: "))
+    if nota > 10 or nota < 0:
+       print("Ingrese notas entre 0-10")
+    else:
+        estudiantes.append({
+         "nombre": nombre,
+         "nota": nota   
+        })
+    
+    control = input("Desea continuar S/N:").lower()
+
+print("--------------FIN-----------------------")
 
 saldo = 20.0
 while saldo > 0:
@@ -6,8 +24,8 @@ while saldo > 0:
         print("Saldo insuficiente", saldo)       
     else:
         saldo -= gasto
-        print("Saldo Agotado:", saldo)
-
+        print("Saldo Disponible:", saldo)
+print("Presupuesto agotado")
 print("-------------------------------------")
 
 clave = "2026"
